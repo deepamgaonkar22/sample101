@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pallu &amp; Pleat – Saree Tailoring in Sector 100, Noida</title>
+<meta name="description" content="Home-based saree tailor in Sector 100, Noida offering fall and pico, blouse stitching, petticoats, tassels and alterations.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Mukta:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --green:#12383a; --green2:#1d5558; --pink:#b0245a; --gold:#e3a21a;
+  --paper:#fbf6f8; --ink:#1c2426; --muted:#5c6a6c; --line:#e6d9de;
+  --display:"Cormorant Garamond",Georgia,serif;
+  --body:"Mukta","Segoe UI",system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;font-family:var(--body);font-size:1.05rem;line-height:1.65;color:var(--ink);background:var(--paper)}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+h1,h2,h3{font-family:var(--display);line-height:1.1;margin:0}
+h2{font-size:clamp(2rem,5vw,2.8rem);color:var(--green);margin-bottom:.4em}
+p{margin:0 0 1em;max-width:62ch}
+
+/* header */
+header{position:sticky;top:0;z-index:10;background:var(--green);color:#fff}
+header .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 20px;padding-top:10px;padding-bottom:10px}
+.brand{font-family:var(--display);font-size:1.5rem;font-weight:700;text-decoration:none}
+nav{display:flex;flex-wrap:wrap;gap:4px 18px}
+nav a{text-decoration:none;padding:4px 0;border-bottom:2px solid transparent}
+nav a:hover{border-color:var(--gold)}
+
+/* hero: the border of a saree is the signature */
+.hero{background:var(--green);color:#fff;padding:64px 0 0}
+.hero h1{font-size:clamp(2.6rem,8vw,5rem);font-weight:700;max-width:14ch}
+.hero p{font-size:1.2rem;color:#d7e6e4;margin-top:18px}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin:26px 0 56px}
+.btn{display:inline-block;padding:12px 24px;border-radius:4px;font-weight:600;text-decoration:none;border:2px solid var(--gold);cursor:pointer;font:inherit;font-weight:600}
+.btn.solid{background:var(--gold);color:var(--green)}
+.btn.ghost{color:#fff}
+.btn:hover{filter:brightness(1.1)}
+.border{height:34px;background:
+  repeating-linear-gradient(90deg,var(--gold) 0 14px,transparent 14px 28px) 0 6px/100% 4px no-repeat,
+  repeating-linear-gradient(90deg,var(--pink) 0 22px,var(--paper) 22px 44px) 0 14px/100% 14px no-repeat,
+  repeating-linear-gradient(90deg,var(--gold) 0 14px,transparent 14px 28px) 0 30px/100% 4px no-repeat,
+  var(--paper)}
+
+section{padding:64px 0}
+.alt{background:#f3e9ee}
+
+/* services */
+.services{display:grid;gap:0;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));border-top:2px solid var(--green)}
+.service{padding:22px 22px 22px 0;border-bottom:1px solid var(--line)}
+.service h3{font-size:1.6rem;color:var(--pink)}
+.service p{margin:.3em 0 0;color:var(--muted)}
+.service .price{font-weight:600;color:var(--ink)}
+
+/* process */
+.steps{list-style:none;counter-reset:s;padding:0;margin:0;display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+.steps li{counter-increment:s;padding-left:46px;position:relative}
+.steps li::before{content:counter(s);position:absolute;left:0;top:0;width:34px;height:34px;border-radius:50%;background:var(--pink);color:#fff;display:grid;place-items:center;font-weight:600}
+.steps b{display:block;font-family:var(--display);font-size:1.4rem;color:var(--green)}
+
+/* gallery */
+.gallery{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(160px,1fr))}
+.tile{aspect-ratio:4/5;border-radius:4px;display:flex;align-items:flex-end;padding:10px;color:#fff;font-weight:600;background-size:cover;background-position:center}
+.t1{background-color:var(--pink)} .t2{background-color:var(--green2)} .t3{background-color:#7a3d8f} .t4{background-color:#c4701a}
+.note{font-size:.9rem;color:var(--muted)}
+
+/* testimonials */
+blockquote{margin:0 0 18px;padding-left:18px;border-left:4px solid var(--gold);max-width:60ch}
+blockquote footer{all:unset;display:block;margin-top:6px;color:var(--muted);font-size:.95rem}
+
+/* contact */
+.contact{display:grid;gap:40px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+dl{margin:0}dt{font-weight:600;color:var(--green);margin-top:12px}dd{margin:0}
+form{display:grid;gap:12px}
+label{display:grid;gap:4px;font-weight:600}
+input,select,textarea{font:inherit;padding:10px;border:1px solid #bfaab3;border-radius:4px;background:#fff;width:100%}
+#msg{min-height:1.5em;color:var(--pink);font-weight:600}
+
+footer.site{background:var(--green);color:#cfe0de;padding:26px 0;font-size:.95rem}
+
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="brand" href="#home" data-shop>Pallu &amp; Pleat</a>
+    <nav aria-label="Main">
+      <a href="#home">Home</a>
+      <a href="#services">Services</a>
+      <a href="#about">About</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="home" style="padding-bottom:0">
+  <div class="wrap">
+    <h1>Your saree, finished the right way.</h1>
+    <p>Fall and pico, blouse stitching, petticoats and alterations by a tailor who knows how a saree should drape.</p>
+    <div class="btns">
+      <a class="btn solid" href="#contact">Book a fitting</a>
+      <a class="btn ghost" href="#services">See services</a>
+    </div>
+  </div>
+  <div class="border" aria-hidden="true"></div>
+</section>
+
+<section id="services">
+  <div class="wrap">
+    <h2>Services</h2>
+    <p>Bring your saree and fabric. We take measurements, stitch and fit. Prices are starting rates and depend on the fabric and design.</p>
+    <div class="services">
+      <div class="service"><h3>Fall and pico</h3><p>Fall stitched on the border and pico edging so the saree hangs neatly.</p><p class="price" data-price>From ₹60</p></div>
+      <div class="service"><h3>Blouse stitching</h3><p>Custom blouses cut to your measurements: round, boat, back-open and more.</p><p class="price" data-price>From ₹350</p></div>
+      <div class="service"><h3>Petticoat stitching</h3><p>Petticoats in cotton or satin, sized for a comfortable fit.</p><p class="price" data-price>From ₹150</p></div>
+      <div class="service"><h3>Alterations</h3><p>Blouse resizing, sleeve and neck changes, and repairs.</p><p class="price" data-price>From ₹50</p></div>
+      <div class="service"><h3>Tassels and finishing</h3><p>Kuchu, tassels and edge finishing for sarees and dupattas.</p><p class="price" data-price>From ₹40</p></div>
+      <div class="service"><h3>Ready-to-wear saree</h3><p>Pre-stitched pleats so the saree is quick to put on.</p><p class="price" data-price>From ₹200</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="about">
+  <div class="wrap">
+    <h2>About us</h2>
+    <p data-about>A small tailoring studio in Lotus Boulevard, Sector 100, focused on everything a saree needs. Every piece is measured, stitched and checked by hand, and we aim to return it on the date we promise.</p>
+    <h3 style="margin:34px 0 18px;font-size:1.8rem;color:var(--green)">How it works</h3>
+    <ol class="steps">
+      <li><b>Visit</b>Bring your saree or blouse piece.</li>
+      <li><b>Measure</b>We take measurements and note your style.</li>
+      <li><b>Stitch</b>We stitch and give you a pickup date.</li>
+      <li><b>Fit</b>Try it on. We adjust if needed.</li>
+    </ol>
+  </div>
+</section>
+
+<section id="gallery">
+  <div class="wrap">
+    <h2>Gallery</h2>
+    <div class="gallery">
+      <div class="tile" style="background-image:linear-gradient(transparent 55%,rgba(0,0,0,.65)),url('images/blouse.jpg')" role="img" aria-label="Purple blouse with gold border and beaded latkans">Blouse stitching</div>
+      <div class="tile" style="background-image:linear-gradient(transparent 55%,rgba(0,0,0,.65)),url('images/ready-to-wear.jpg')" role="img" aria-label="Yellow ready-to-wear saree with floral work">Ready-to-wear saree</div>
+      <div class="tile" style="background-image:linear-gradient(transparent 55%,rgba(0,0,0,.65)),url('images/fall-pico.jpg')" role="img" aria-label="Yellow saree border with fall and pico finishing">Fall and pico</div>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="reviews">
+  <div class="wrap">
+    <h2>What customers say</h2>
+    <blockquote>Sample review: replace with a real customer comment.<footer>Customer name</footer></blockquote>
+    <blockquote>Sample review: replace with a real customer comment.<footer>Customer name</footer></blockquote>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap contact">
+    <div>
+      <h2>Contact</h2>
+      <dl>
+        <dt>Address</dt><dd data-address>Flat 606, Tower 10, Lotus Boulevard, Sector 100, Noida, Uttar Pradesh</dd>
+        <dt>Phone and WhatsApp</dt><dd><a data-phone-link href="tel:+917263060373">+91 72630 60373</a></dd>
+        <dt>Hours</dt><dd data-hours>10 am – 12 noon and 3:30 pm – 7 pm</dd>
+      </dl>
+    </div>
+    <form id="enquiry">
+      <label>Your name<input name="name" required autocomplete="name"></label>
+      <label>Phone number<input name="phone" type="tel" required autocomplete="tel"></label>
+      <label>What do you need?
+        <select name="service">
+          <option>Fall and pico</option><option>Blouse stitching</option><option>Petticoat stitching</option>
+          <option>Alterations</option><option>Tassels and finishing</option><option>Ready-to-wear saree</option>
+        </select>
+      </label>
+      <label>Message<textarea name="note" rows="3"></textarea></label>
+      <button class="btn solid" type="submit">Send on WhatsApp</button>
+      <div id="msg" role="status"></div>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="site">
+  <div class="wrap">© <span id="yr"></span> <span data-shop>Pallu &amp; Pleat</span>. Website made as a student project with the owner's permission.</div>
+</footer>
+
+<script>
+/* EDIT THESE ONLY: the whole site updates from here */
+const SHOP = {
+  name: "Pallu & Pleat",
+  phone: "917263060373",          // country code + number, no + or spaces
+  phoneDisplay: "+91 72630 60373",
+  address: "Flat 606, Tower 10, Lotus Boulevard, Sector 100, Noida, Uttar Pradesh",
+  hours: "10 am – 12 noon and 3:30 pm – 7 pm"
+};
+
+document.querySelectorAll("[data-shop]").forEach(e => e.textContent = SHOP.name);
+document.title = SHOP.name + " – Saree Tailoring";
+document.querySelector("[data-address]").textContent = SHOP.address;
+document.querySelector("[data-hours]").textContent = SHOP.hours;
+const pl = document.querySelector("[data-phone-link]");
+pl.textContent = SHOP.phoneDisplay;
+pl.href = "tel:+" + SHOP.phone;
+document.getElementById("yr").textContent = new Date().getFullYear();
+
+document.getElementById("enquiry").addEventListener("submit", function (ev) {
+  ev.preventDefault();
+  const f = new FormData(this);
+  const text = "Hello, I'm " + f.get("name") + " (" + f.get("phone") + "). I need: " +
+    f.get("service") + ". " + (f.get("note") || "");
+  window.open("https://wa.me/" + SHOP.phone + "?text=" + encodeURIComponent(text), "_blank");
+  document.getElementById("msg").textContent = "Opening WhatsApp with your message.";
+});
+</script>
+</body>
+</html>
